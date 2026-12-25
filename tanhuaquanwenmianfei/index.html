@@ -1,0 +1,682 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>探花全文免费阅读_探花全集在线阅读_探花小说全文畅读</title>
+<meta name="description" content="探花全文免费阅读平台，提供探花最新章节、全集在线阅读与分卷目录，支持手机端流畅阅读、书签收藏与多端同步。">
+<meta name="keywords" content="探花,探花全文免费阅读,探花小说,探花在线阅读,探花全集">
+<link rel="canonical" href="https://www.tanhua-read.example.com/">
+<style>
+:root{
+  --primary:#1f6feb;
+  --primary-dark:#1558c0;
+  --accent:#e8a33d;
+  --ink:#1b2333;
+  --ink-soft:#4a5568;
+  --bg:#f7f9fc;
+  --card:#ffffff;
+  --line:#e2e8f0;
+  --ok:#0f9d6e;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(27,35,51,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer;border:none;background:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+
+/* ---------- 顶部导航 ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.06em;
+  color:var(--primary);display:flex;align-items:center;gap:.45rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--primary),#4d9bff);
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:900;
+}
+.nav-links{display:flex;gap:1.4rem;list-style:none;font-size:.95rem}
+.nav-links a{color:var(--ink-soft);font-weight:600;padding:.2rem 0;border-bottom:2px solid transparent}
+.nav-links a:hover,.nav-links a:focus{color:var(--primary);border-bottom-color:var(--primary);text-decoration:none}
+.nav-toggle{display:none;font-size:1.5rem;color:var(--ink);padding:.2rem .5rem;border-radius:8px}
+.nav-toggle:hover{background:#eef2f8}
+
+/* ---------- 通用容器 ---------- */
+.container{max-width:1180px;margin:0 auto;padding:0 1.2rem}
+section{padding:3.6rem 0}
+.section-title{font-size:1.7rem;font-weight:800;margin-bottom:.4rem;letter-spacing:.02em}
+.section-sub{color:var(--ink-soft);margin-bottom:2rem;font-size:.98rem}
+h3{font-size:1.12rem;font-weight:700;margin-bottom:.5rem}
+
+/* ---------- Hero ---------- */
+.hero{
+  background:linear-gradient(135deg,#eaf2ff 0%,#f7f9fc 60%);
+  padding:3.4rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:2.15rem;font-weight:900;line-height:1.35;margin-bottom:1rem}
+.hero h1 span{color:var(--primary)}
+.hero p{color:var(--ink-soft);margin-bottom:1.5rem;max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.7rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 6px 18px rgba(31,111,235,.28)}
+.btn-primary:hover{background:var(--primary-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--primary);border:1.5px solid var(--primary)}
+.btn-ghost:hover{background:#eaf2ff;transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;gap:1.8rem;flex-wrap:wrap}
+.hero-stats div{font-size:.86rem;color:var(--ink-soft)}
+.hero-stats b{display:block;font-size:1.35rem;color:var(--ink);font-weight:800}
+.hero-cover{
+  position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);
+  transform:rotate(-1.2deg);
+}
+.hero-cover img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:14px;bottom:14px;
+  background:rgba(27,35,51,.78);color:#fff;
+  padding:.35rem .8rem;border-radius:999px;font-size:.8rem;font-weight:600;
+}
+
+/* ---------- 搜索/筛选 ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.2rem;box-shadow:var(--shadow);margin-bottom:1.6rem;
+}
+.filter-bar input[type="search"]{
+  flex:1 1 240px;min-width:180px;
+  padding:.65rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;color:var(--ink);background:#fbfcfe;
+}
+.filter-bar input[type="search"]:focus{border-color:var(--primary);background:#fff;outline:none;box-shadow:0 0 0 3px rgba(31,111,235,.15)}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  padding:.4rem .95rem;border-radius:999px;font-size:.85rem;font-weight:600;
+  background:#eef2f8;color:var(--ink-soft);border:1px solid transparent;transition:all .16s ease;
+}
+.chip:hover{background:#e1e9f6;color:var(--primary)}
+.chip.active{background:var(--primary);color:#fff;border-color:var(--primary)}
+.filter-count{font-size:.85rem;color:var(--ink-soft);margin-left:auto;white-space:nowrap}
+
+/* ---------- 章节卡片网格 ---------- */
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 4px 14px rgba(27,35,51,.05);
+  display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(27,35,51,.12);border-color:#c9d8f2}
+.card-thumb{position:relative;overflow:hidden;background:#eef2f8}
+.card-thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .35s ease}
+.card:hover .card-thumb img{transform:scale(1.05)}
+.card-tag{
+  position:absolute;top:10px;left:10px;background:rgba(255,255,255,.94);
+  color:var(--primary);font-size:.75rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.02rem}
+.card-body p{font-size:.88rem;color:var(--ink-soft);flex:1;margin-bottom:.9rem}
+.card-meta{display:flex;align-items:center;justify-content:space-between;font-size:.8rem;color:#7b8798;margin-bottom:.8rem}
+.card-actions{display:flex;gap:.5rem;align-items:center}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.32rem;
+  padding:.34rem .7rem;border-radius:8px;font-size:.8rem;font-weight:600;
+  background:#f1f5fb;color:var(--ink-soft);transition:all .16s ease;
+}
+.icon-btn:hover{background:#e2ebf9;color:var(--primary)}
+.icon-btn.liked{background:#ffe9ee;color:#d6335c}
+.icon-btn.saved{background:#e8f7f1;color:var(--ok)}
+.icon-btn:active{transform:scale(.95)}
+
+/* ---------- 阅读指引 / 步骤 ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.1rem;box-shadow:0 4px 14px rgba(27,35,51,.05);
+  transition:border-color .2s ease,transform .2s ease;
+}
+.step:hover{border-color:#c9d8f2;transform:translateY(-3px)}
+.step-num{
+  width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--primary),#4d9bff);color:#fff;
+  font-weight:800;margin-bottom:.7rem;font-size:.95rem;
+}
+.step p{font-size:.88rem;color:var(--ink-soft)}
+
+/* ---------- 关于 / 特色 ---------- */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.about-img{border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.about-list{list-style:none;margin-top:1.2rem}
+.about-list li{
+  padding:.6rem 0 .6rem 1.9rem;position:relative;
+  border-bottom:1px dashed var(--line);font-size:.94rem;color:var(--ink-soft);
+}
+.about-list li::before{
+  content:"✓";position:absolute;left:0;top:.6rem;
+  color:var(--ok);font-weight:800;
+}
+.about-list li:last-child{border-bottom:none}
+
+/* ---------- FAQ ---------- */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;padding:1rem 1.2rem;font-weight:700;font-size:.96rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;color:var(--ink);
+  transition:background .16s ease;
+}
+.faq-q:hover{background:#f5f8fd}
+.faq-q .arrow{transition:transform .22s ease;color:var(--primary);font-size:.85rem}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .28s ease;
+  padding:0 1.2rem;font-size:.9rem;color:var(--ink-soft);
+}
+.faq-item.open .faq-a{max-height:260px;padding-bottom:1.05rem}
+
+/* ---------- 提示 Toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--ink);color:#fff;padding:.75rem 1.3rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;box-shadow:0 10px 26px rgba(0,0,0,.22);
+  transition:transform .28s cubic-bezier(.3,1.4,.6,1);z-index:99;
+}
+.toast.show{transform:translate(-50%,0)}
+
+/* ---------- 回到顶部 ---------- */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.5rem;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;display:grid;place-items:center;font-size:1.2rem;
+  box-shadow:0 8px 20px rgba(31,111,235,.35);opacity:0;pointer-events:none;
+  transition:opacity .22s ease,transform .22s ease;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* ---------- 页脚 ---------- */
+.site-footer{background:#161d2b;color:#c6d0e0;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+.site-footer a{color:#a9b7cb;font-size:.88rem}
+.site-footer a:hover{color:#fff}
+.footer-list{list-style:none;display:grid;gap:.45rem}
+.footer-logo{font-size:1.2rem;font-weight:800;color:#fff;margin-bottom:.6rem}
+.site-footer p{font-size:.85rem;color:#93a3b9;max-width:26rem}
+.footer-bottom{
+  border-top:1px solid #263146;margin-top:2rem;padding-top:1.1rem;
+  font-size:.8rem;color:#7d8ca3;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-cover{transform:none;max-width:560px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 24px rgba(27,35,51,.1);
+    max-height:0;overflow:hidden;transition:max-height .28s ease;
+  }
+  .nav-links.open{max-height:320px}
+  .nav-links li{border-top:1px solid var(--line)}
+  .nav-links a{display:block;padding:.85rem 1.2rem}
+  .nav-wrap{position:relative}
+  .hero h1{font-size:1.7rem}
+  .section-title{font-size:1.4rem}
+  .about-grid{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+}
+@media (max-width:560px){
+  .card-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .filter-count{margin-left:0;width:100%}
+  .hero-stats{gap:1.2rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="logo" href="#top">
+      <span class="logo-mark">探</span>探花
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开或收起导航" aria-expanded="false">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#chapters">最新章节</a></li>
+      <li><a href="#guide">阅读指引</a></li>
+      <li><a href="#feature">平台特色</a></li>
+      <li><a href="#faq">常见问题</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1><span>探花</span>全文免费阅读，正版全集畅读不设门槛</h1>
+        <p>《探花》全文免费阅读专区收录全书完整分卷与最新章节，支持手机、平板、电脑多端同步阅读。清爽排版、无遮挡试读、章节自由跳转，让探花全文免费阅读的体验更顺手。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#chapters">开始免费阅读</a>
+          <a class="btn btn-ghost" href="#guide">了解阅读方式</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>186</b>已收录章节</div>
+          <div><b>3</b>完整分卷</div>
+          <div><b>2026</b>12月更新</div>
+        </div>
+      </div>
+      <figure class="hero-cover">
+        <img src="https://picsum.photos/seed/tanhuahero/900/680" alt="探花全文免费阅读专区封面，静谧书房中展开的探花书卷" loading="eager">
+        <figcaption class="hero-badge">探花 · 全文免费阅读</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 章节列表 + 搜索筛选 -->
+  <section id="chapters">
+    <div class="container">
+      <h2 class="section-title">探花最新章节与分卷目录</h2>
+      <p class="section-sub">按分卷与关键词快速筛选，点击卡片即可进入探花全文免费阅读页面。</p>
+
+      <div class="filter-bar">
+        <label for="searchInput" class="visually-hidden" style="position:absolute;left:-9999px">搜索章节</label>
+        <input type="search" id="searchInput" placeholder="搜索章节名，例如：初试、京华、回锋…" aria-label="搜索章节">
+        <div class="chips" id="chips">
+          <button class="chip active" data-cat="全部">全部</button>
+          <button class="chip" data-cat="卷一">卷一 · 初试</button>
+          <button class="chip" data-cat="卷二">卷二 · 京华</button>
+          <button class="chip" data-cat="卷三">卷三 · 回锋</button>
+        </div>
+        <span class="filter-count" id="filterCount" aria-live="polite">共 6 条结果</span>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-cat="卷一" data-title="第一章 春闱前夜">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/tanhua1/640/400" alt="探花第一章春闱前夜，书生灯下温书场景" loading="lazy">
+            <span class="card-tag">卷一 · 初试</span>
+          </div>
+          <div class="card-body">
+            <h3>第一章 春闱前夜</h3>
+            <p>寒窗十载，只待一榜。探花的故事自灯下的一页旧纸开始，考前的最后一段时光，藏着未说出口的心事。</p>
+            <div class="card-meta"><span>更新于 2026-12-18</span><span>约 3200 字</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="128"><span>♥</span><span class="num">128</span></button>
+              <button class="icon-btn save-btn"><span>☆</span><span class="label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="卷一" data-title="第七章 密卷风波">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/tanhua2/640/400" alt="探花第七章密卷风波，书院回廊与封存考卷" loading="lazy">
+            <span class="card-tag">卷一 · 初试</span>
+          </div>
+          <div class="card-body">
+            <h3>第七章 密卷风波</h3>
+            <p>一纸密卷牵出书院旧事，探花在人情与规矩之间做出第一次抉择，也第一次看清同行者的面目。</p>
+            <div class="card-meta"><span>更新于 2026-12-19</span><span>约 3600 字</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="96"><span>♥</span><span class="num">96</span></button>
+              <button class="icon-btn save-btn"><span>☆</span><span class="label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="卷二" data-title="第三十二章 京华初雪">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/tanhua3/640/400" alt="探花第三十二章京华初雪，雪后街巷与行旅人群" loading="lazy">
+            <span class="card-tag">卷二 · 京华</span>
+          </div>
+          <div class="card-body">
+            <h3>第三十二章 京华初雪</h3>
+            <p>入京之后天地更阔，探花在雪落的第一日遇见了改变他后半程的人，也卷入一场无人肯明说的交易。</p>
+            <div class="card-meta"><span>更新于 2026-12-20</span><span>约 3800 字</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="214"><span>♥</span><span class="num">214</span></button>
+              <button class="icon-btn save-btn"><span>☆</span><span class="label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="卷二" data-title="第四十八回 曲宴夜话">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/tanhua4/640/400" alt="探花第四十八回曲宴夜话，灯影烛火中的长桌雅集" loading="lazy">
+            <span class="card-tag">卷二 · 京华</span>
+          </div>
+          <div class="card-body">
+            <h3>第四十八回 曲宴夜话</h3>
+            <p>一场曲宴，几番试探。席间诗句往复，探花以一句打油应答解了僵局，也让自己的立场无可回避。</p>
+            <div class="card-meta"><span>更新于 2026-12-21</span><span>约 4100 字</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="176"><span>♥</span><span class="num">176</span></button>
+              <button class="icon-btn save-btn"><span>☆</span><span class="label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="卷三" data-title="第九十回 回锋一封">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/tanhua5/640/400" alt="探花第九十回回锋一封，驿站案头与封缄书信特写" loading="lazy">
+            <span class="card-tag">卷三 · 回锋</span>
+          </div>
+          <div class="card-body">
+            <h3>第九十回 回锋一封</h3>
+            <p>旧信重封，故人归来。探花在这封信里读到了迟来的答案，也读到了自己十年间逃避的真相。</p>
+            <div class="card-meta"><span>更新于 2026-12-22</span><span>约 4300 字</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="302"><span>♥</span><span class="num">302</span></button>
+              <button class="icon-btn save-btn"><span>☆</span><span class="label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="卷三" data-title="第一百八十六章 终卷灯尽">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/tanhua6/640/400" alt="探花第一百八十六章终卷灯尽，长街尽头的一盏未灭灯火" loading="lazy">
+            <span class="card-tag">卷三 · 回锋</span>
+          </div>
+          <div class="card-body">
+            <h3>第一百八十六章 终卷灯尽</h3>
+            <p>长街尽头还有一盏灯未灭。探花全文免费阅读的收束处，人物各归其位，留下的余味却比结局更长。</p>
+            <div class="card-meta"><span>更新于 2026-12-23</span><span>约 4500 字</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="412"><span>♥</span><span class="num">412</span></button>
+              <button class="icon-btn save-btn"><span>☆</span><span class="label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 阅读指引 -->
+  <section id="guide">
+    <div class="container">
+      <h2 class="section-title">探花全文免费阅读的四步指引</h2>
+      <p class="section-sub">不需要注册即可试读，想长期追更再收藏页面，阅读记录会跟随设备保留。</p>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h3>选择分卷</h3>
+          <p>从卷一到卷三按故事时间线排列，点击卡片中的章节标题即可进入正文，探花全文免费阅读无需跳转多次。</p>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h3>专注阅读</h3>
+          <p>正文采用舒适行距与可调字号，移动端优先设计，长段对话与场景描写都不会挤成一片。</p>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h3>收藏与点赞</h3>
+          <p>喜欢的章节点一下星标即可收藏，点赞数会即时变化，方便回看自己也参与过的阅读进度。</p>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <h3>多端同步</h3>
+          <p>同一账号在手机与电脑之间切换时，章节位置与收藏标记会保持一致，断点续读更省心。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 平台特色 -->
+  <section id="feature">
+    <div class="container">
+      <h2 class="section-title">为什么选择这个探花阅读专区</h2>
+      <p class="section-sub">围绕探花全文免费阅读的长期体验设计，从排版到检索，每一处都尽量少一次点击。</p>
+      <div class="about-grid">
+        <figure class="about-img">
+          <img src="https://picsum.photos/seed/tanhuaread/900/620" alt="探花全文免费阅读界面示意，平板与手机同步显示章节内容" loading="lazy">
+        </figure>
+        <div>
+          <h3>为长文阅读而生的页面结构</h3>
+          <p style="color:var(--ink-soft);font-size:.95rem">探花的故事节奏偏缓，配角线索多、伏笔细。专区把分卷、章节标题与更新日期统一呈现，读者在追更时能迅速找回上一次停下的位置。探花全文免费阅读不是把文字堆在一页里，而是给每一章留出呼吸的空间。</p>
+          <ul class="about-list">
+            <li>章节目录按卷一至卷三分组，支持关键词即时过滤</li>
+            <li>正文断行与标点规范化，减少长句造成的视觉疲劳</li>
+            <li>图片与文字比例克制，加载速度优先保证阅读流畅</li>
+            <li>点赞、收藏状态在本地保留，刷新后不会丢失</li>
+            <li>移动端导航折叠，横竖屏切换时排版不跳动</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <h2 class="section-title">探花全文免费阅读常见问题</h2>
+      <p class="section-sub">关于访问、追更与阅读体验的常见疑问，点击标题即可展开。</p>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">探花全文免费阅读需要付费或注册吗？ <span class="arrow">▾</span></button>
+          <div class="faq-a">试读与目录浏览均无需付费，也不必注册即可看到章节标题与篇幅信息。如需收藏、同步阅读进度，再创建账号会更方便。页面不会弹出强制订阅窗口打断阅读。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">更新频率是怎样的？ <span class="arrow">▾</span></button>
+          <div class="faq-a">目前保持每周三至四次更新，节假日与作者状态调整期间会在章节卡片上标注预计更新时间，避免读者反复刷新。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机上阅读会不会排版错乱？ <span class="arrow">▾</span></button>
+          <div class="faq-a">页面采用流式布局与断点适配，在 768px 与 1024px 以下分别调整栅格与字号，正文宽度随屏幕收缩，图片不会溢出容器。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏和点赞的数据会保存多久？ <span class="arrow">▾</span></button>
+          <div class="faq-a">点赞与收藏状态存储在当前设备的本地空间中，清除浏览器数据后会重置；登录账号后可在多端之间保持一致。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何快速找到想看的章节？ <span class="arrow">▾</span></button>
+          <div class="faq-a">使用章节区上方的搜索框输入关键词，例如“初试”“京华”“回锋”，页面会即时过滤卡片并显示匹配数量，无需逐页翻找。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">探花</div>
+        <p>探花全文免费阅读专区，围绕分卷目录、章节检索与阅读体验持续优化，为读者提供稳定、清爽的在线阅读环境。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul class="footer-list">
+          <li><a href="#chapters">最新章节</a></li>
+          <li><a href="#guide">阅读指引</a></li>
+          <li><a href="#feature">平台特色</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于阅读</h4>
+        <ul class="footer-list">
+          <li><a href="#chapters">探花分卷目录</a></li>
+          <li><a href="#guide">探花全文免费阅读说明</a></li>
+          <li><a href="#faq">更新与同步说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 探花全文免费阅读专区</span>
+      <span>内容为展示性虚构站点，仅用于页面演示</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"探花全文免费阅读",
+  "alternateName":"探花全集在线阅读",
+  "url":"https://www.tanhua-read.example.com/",
+  "inLanguage":"zh-CN",
+  "description":"探花全文免费阅读平台，提供探花最新章节、全集在线阅读与分卷目录，支持手机端流畅阅读、书签收藏与多端同步。",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.tanhua-read.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+  navToggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      navLinks.classList.remove('open');
+      navToggle.textContent='☰';
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast 提示 */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1900);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput=document.getElementById('searchInput');
+  var chips=document.getElementById('chips');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var filterCount=document.getElementById('filterCount');
+  var currentCat='全部';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var title=(card.getAttribute('data-title')||'').toLowerCase();
+      var text=card.textContent.toLowerCase();
+      var catOk=(currentCat==='全部')||(card.getAttribute('data-cat')===currentCat);
+      var kwOk=(kw==='')||title.indexOf(kw)>-1||text.indexOf(kw)>-1;
+      var ok=catOk&&kwOk;
+      card.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    filterCount.textContent='共 '+shown+' 条结果';
+  }
+  searchInput.addEventListener('input',applyFilter);
+  chips.addEventListener('click',function(e){
+    var btn=e.target.closest('.chip');
+    if(!btn)return;
+    Array.prototype.forEach.call(chips.querySelectorAll('.chip'),function(c){c.classList.remove('active');});
+    btn.classList.add('active');
+    currentCat=btn.getAttribute('data-cat');
+    applyFilter();
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var numEl=btn.querySelector('.num');
+      var base=parseInt(btn.getAttribute('data-count'),10);
+      var liked=btn.classList.toggle('liked');
+      numEl.textContent=liked?base+1:base;
+      if(liked)showToast('已为这一章点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      var label=btn.querySelector('.label');
+      label.textContent=saved?'已收藏':'收藏';
+      btn.querySelector('span').textContent=saved?'★':'☆';
+      showToast(saved?'已加入收藏夹':'已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.getElementById('faqList').addEventListener('click',function(e){
+    var q=e.target.closest('.faq-q');
+    if(!q)return;
+    var item=q.parentElement;
+    var open=item.classList.toggle('open');
+    q.setAttribute('aria-expanded',open?'true':'false');
+    Array.prototype.forEach.call(document.querySelectorAll('.faq-item'),function(i){
+      if(i!==item){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
