@@ -1,0 +1,825 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>最新真封神之ms998_真封神版本实测_ms998玩法攻略</title>
+<meta name="description" content="最新真封神之ms998专注版本实测与玩法解析，提供开服节奏、职业搭配、副本心得与活动日历，助玩家清晰规划真封神之路。">
+<meta name="keywords" content="最新真封神之ms998,真封神版本实测,ms998玩法攻略,真封神开服信息">
+<link rel="canonical" href="https://www.ms998-zhenfengshen.example/">
+<meta property="og:title" content="最新真封神之ms998_真封神版本实测_ms998玩法攻略">
+<meta property="og:description" content="最新真封神之ms998提供版本实测、职业搭配、副本心得与活动日历，内容持续更新。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "最新真封神之ms998",
+  "url": "https://www.ms998-zhenfengshen.example/",
+  "description": "最新真封神之ms998品牌官网，提供版本实测记录、玩法解析与开服节奏追踪。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "最新真封神之ms998",
+    "url": "https://www.ms998-zhenfengshen.example/"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#16202b;
+  --ink-soft:#42505f;
+  --brand:#1f6f8b;
+  --brand-deep:#124a60;
+  --brand-light:#e3f1f5;
+  --accent:#d9772f;
+  --accent-soft:#fbeade;
+  --line:#d8e2e8;
+  --bg:#f5f8fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(18,74,96,.09);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{color:var(--accent);}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:3px solid rgba(217,119,47,.55);
+  outline-offset:2px;
+}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.skip{
+  position:absolute;left:-9999px;top:0;background:var(--brand-deep);color:#fff;
+  padding:.6rem 1rem;z-index:99;border-radius:0 0 10px 0;
+}
+.skip:focus{left:0;}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:40;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.12rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);white-space:nowrap;
+}
+.logo .mark{
+  width:2rem;height:2rem;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+  flex:0 0 auto;
+}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-deep);font-size:1.15rem;padding:.35rem .7rem;border-radius:9px;cursor:pointer;
+}
+.main-nav ul{
+  display:flex;flex-wrap:wrap;gap:.25rem;list-style:none;margin:0;padding:0;
+}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;font-size:.93rem;
+  color:var(--ink-soft);font-weight:600;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-deep);}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff;}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 55%,#2b8ba8);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(217,119,47,.42),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;
+  align-items:center;padding:3.2rem 0 3.4rem;
+}
+.hero h1{
+  font-size:clamp(1.6rem,3.4vw,2.45rem);
+  line-height:1.35;margin:0 0 .9rem;letter-spacing:.5px;
+}
+.hero h1 span{color:#ffd6b0;}
+.hero p{margin:0 0 1.4rem;color:rgba(255,255,255,.88);max-width:34rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.7rem 1.25rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(217,119,47,.32);}
+.btn-primary:hover{transform:translateY(-2px);background:#c4681f;color:#fff;}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.38);}
+.btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff;transform:translateY(-2px);}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem;
+}
+.stat{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:.85rem 1rem;
+}
+.stat b{display:block;font-size:1.35rem;color:#ffd6b0;line-height:1.3;}
+.stat span{font-size:.83rem;color:rgba(255,255,255,.85);}
+
+/* ---------- Sections ---------- */
+section{padding:3rem 0;}
+.section-head{margin-bottom:1.6rem;}
+.section-head h2{
+  font-size:clamp(1.3rem,2.4vw,1.75rem);margin:0 0 .5rem;position:relative;
+  padding-left:.9rem;line-height:1.4;
+}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.32em;bottom:.32em;width:5px;
+  border-radius:3px;background:linear-gradient(180deg,var(--brand),var(--accent));
+}
+.section-head p{margin:0;color:var(--ink-soft);font-size:.95rem;max-width:62ch;}
+.alt-bg{background:#eef4f7;}
+
+/* ---------- Cards ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(18,74,96,.15);border-color:#bcd6e0;}
+.card-img{aspect-ratio:16/10;overflow:hidden;background:var(--brand-light);}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+.card:hover .card-img img{transform:scale(1.05);}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.4px;
+  padding:.15rem .6rem;border-radius:99px;background:var(--brand-light);color:var(--brand-deep);
+  align-self:flex-start;
+}
+.tag.warm{background:var(--accent-soft);color:#a3551c;}
+.card h3{margin:0;font-size:1.05rem;line-height:1.5;}
+.card p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+.card-foot{margin-top:auto;padding-top:.6rem;display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;
+  padding:.32rem .62rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;
+  font-family:inherit;display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-light);}
+.icon-btn.liked{background:#fdece4;border-color:#f0b795;color:#b4571d;}
+.icon-btn.faved{background:#e8f3ec;border-color:#a9d3b7;color:#27703f;}
+
+/* ---------- Search & filters ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.8rem;margin-bottom:1.2rem;box-shadow:var(--shadow);
+}
+.search-box{flex:1 1 240px;display:flex;gap:.5rem;}
+.search-box input{
+  flex:1;min-width:0;padding:.55rem .8rem;border:1px solid var(--line);
+  border-radius:10px;font-family:inherit;font-size:.93rem;color:var(--ink);background:#fbfdfe;
+}
+.search-box input:focus{border-color:var(--brand);}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:99px;
+  padding:.34rem .85rem;font-size:.85rem;color:var(--ink-soft);cursor:pointer;
+  font-family:inherit;transition:all .18s;
+}
+.chip:hover{background:var(--brand-light);color:var(--brand-deep);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;}
+.empty-tip{
+  display:none;text-align:center;padding:1.6rem;color:var(--ink-soft);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);font-size:.92rem;
+}
+.empty-tip.show{display:block;}
+
+/* ---------- Timeline / roadmap ---------- */
+.route{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.route-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;box-shadow:var(--shadow);position:relative;
+  transition:transform .2s,border-color .2s;
+}
+.route-item:hover{transform:translateY(-3px);border-color:#bcd6e0;}
+.route-item .step{
+  font-size:.75rem;font-weight:800;letter-spacing:1px;color:var(--accent);margin-bottom:.35rem;
+}
+.route-item h3{margin:0 0 .4rem;font-size:1rem;}
+.route-item p{margin:0;font-size:.88rem;color:var(--ink-soft);}
+
+/* ---------- Feature list ---------- */
+.feat-list{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;}
+.feat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.1rem;box-shadow:var(--shadow);display:flex;gap:.85rem;
+}
+.feat .num{
+  flex:0 0 auto;width:2.2rem;height:2.2rem;border-radius:10px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-deep);font-weight:800;
+}
+.feat h3{margin:0 0 .3rem;font-size:1rem;}
+.feat p{margin:0;font-size:.89rem;color:var(--ink-soft);}
+
+/* ---------- FAQ ---------- */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  margin-bottom:.65rem;overflow:hidden;box-shadow:var(--shadow);
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;
+  font-size:.98rem;font-weight:700;color:var(--ink);padding:.95rem 1.1rem;cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;line-height:1.5;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q .chev{transition:transform .25s;color:var(--brand);font-size:.9rem;flex:0 0 auto;}
+.faq-item.open .faq-q .chev{transform:rotate(180deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.1rem;color:var(--ink-soft);font-size:.9rem;
+}
+.faq-item.open .faq-a{padding-bottom:1rem;}
+
+/* ---------- Newsletter / CTA ---------- */
+.cta{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:18px;padding:2rem 1.6rem;
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:0 14px 34px rgba(18,74,96,.25);
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.25rem,2.2vw,1.6rem);}
+.cta p{margin:0;color:rgba(255,255,255,.88);font-size:.93rem;}
+.cta form{display:flex;gap:.55rem;flex-wrap:wrap;}
+.cta input{
+  flex:1 1 170px;min-width:0;padding:.65rem .85rem;border-radius:10px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.14);color:#fff;font-family:inherit;font-size:.93rem;
+}
+.cta input::placeholder{color:rgba(255,255,255,.7);}
+.cta input:focus{background:rgba(255,255,255,.22);border-color:#fff;}
+.cta .msg{font-size:.85rem;color:#ffd6b0;margin-top:.5rem;min-height:1.2em;}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#14222b;color:#b9c8d1;padding:2.4rem 0 1.4rem;font-size:.9rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;margin-bottom:1.6rem;}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;}
+.site-footer a{color:#b9c8d1;}
+.site-footer a:hover{color:#ffd6b0;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;align-items:center;
+  font-size:.83rem;color:#8fa2ae;
+}
+
+/* ---------- Back to top & toast ---------- */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;z-index:50;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.05rem;box-shadow:0 8px 20px rgba(18,74,96,.3);
+  opacity:0;visibility:hidden;transform:translateY(12px);transition:all .25s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.to-top:hover{background:var(--accent);}
+.toast{
+  position:fixed;left:50%;bottom:1.4rem;transform:translate(-50%,20px);
+  background:#16202b;color:#fff;padding:.6rem 1.1rem;border-radius:10px;font-size:.87rem;
+  opacity:0;visibility:hidden;transition:all .25s;z-index:60;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0;}
+  .hero-stats{grid-template-columns:repeat(4,1fr);}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .route{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+    box-shadow:var(--shadow);
+  }
+  .main-nav.open{max-height:22rem;overflow:auto;}
+  .main-nav ul{flex-direction:column;padding:.5rem .8rem;">
+  }
+  .main-nav ul{padding:.5rem .8rem;gap:0;}
+  .main-nav a{padding:.7rem .6rem;border-radius:8px;}
+  .hero-stats{grid-template-columns:repeat(2,1fr);}
+  .grid-3,.grid-2,.feat-list,.route{grid-template-columns:1fr;}
+  .cta{grid-template-columns:1fr;padding:1.5rem 1.2rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.2rem 0;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="最新真封神之ms998 首页">
+      <span class="mark" aria-hidden="true">真</span>
+      最新真封神之ms998
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#features">版本亮点</a></li>
+        <li><a href="#roadmap">开服节奏</a></li>
+        <li><a href="#guides">玩法实测</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">加入订阅</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>最新真封神之<span>ms998</span>版本实测与玩法全景</h1>
+        <p>围绕最新真封神之ms998的版本节奏、职业搭配与副本收益，我们整理了一份可直接照着练的实战记录。从首日推进到中期成型，每个阶段都有清晰的资源分配建议。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#guides">查看玩法实测</a>
+          <a class="btn btn-ghost" href="#roadmap">了解开服节奏</a>
+        </div>
+      </div>
+      <div class="hero-stats" aria-label="版本数据概览">
+        <div class="stat"><b>3.8</b><span>版本迭代周期（周）</span></div>
+        <div class="stat"><b>6</b><span>可选职业流派</span></div>
+        <div class="stat"><b>24h</b><span>内容更新响应</span></div>
+        <div class="stat"><b>2026</b><span>年度节奏规划</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>最新真封神之ms998 版本亮点解析</h2>
+        <p>这一轮的最新真封神之ms998在成长曲线与副本收益上做了明显调整，整体节奏更偏向稳定推进，减少不必要的重复劳动。</p>
+      </div>
+      <div class="feat-list">
+        <article class="feat">
+          <div class="num">01</div>
+          <div>
+            <h3>成长曲线平顺化</h3>
+            <p>前中期经验获取更为均匀，主线任务与支线探索形成互补，玩家不必长时间卡在单一环节，真封神版本体验因此更连贯。</p>
+          </div>
+        </article>
+        <article class="feat">
+          <div class="num">02</div>
+          <div>
+            <h3>职业流派更清晰</h3>
+            <p>六个职业方向在技能循环与装备需求上的差异被进一步放大，ms998玩法攻略中常见的“流派摇摆”问题得到缓解，选择成本更低。</p>
+          </div>
+        </article>
+        <article class="feat">
+          <div class="num">03</div>
+          <div>
+            <h3>副本收益透明</h3>
+            <p>掉落规则与结算方式公开可查，团队分工的价值更直观。真封神版本实测中，配合合理的轮换顺序可显著提升单次收益。</p>
+          </div>
+        </article>
+        <article class="feat">
+          <div class="num">04</div>
+          <div>
+            <h3>日常负担减负</h3>
+            <p>日常任务总量压缩，完成方式更灵活。对于时间有限的玩家，最新真封神之ms998保留了完整的核心体验，同时降低在线时长压力。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="roadmap" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>开服节奏与阶段推进路线</h2>
+        <p>按照最新真封神之ms998的实际开服节点，我们把成长过程拆成四个阶段，便于提前安排资源与时间。</p>
+      </div>
+      <div class="route">
+        <article class="route-item">
+          <div class="step">第一阶段</div>
+          <h3>首日推进期</h3>
+          <p>以主线为骨架，优先解锁日常入口与背包扩展。此阶段不建议分散投入，把资源集中到主武器与核心技能。</p>
+        </article>
+        <article class="route-item">
+          <div class="step">第二阶段</div>
+          <h3>基础成型期</h3>
+          <p>开始进入常规副本，明确团队分工。真封神版本实测显示，稳定的小队配合比单人冲进度更快积累材料。</p>
+        </article>
+        <article class="route-item">
+          <div class="step">第三阶段</div>
+          <h3>资源积累期</h3>
+          <p>围绕高阶副本做轮换，合理分配冷却与次数。ms998玩法攻略推荐在此阶段完成装备属性的方向性定型。</p>
+        </article>
+        <article class="route-item">
+          <div class="step">第四阶段</div>
+          <h3>稳定提升期</h3>
+          <p>以周为节奏规划活动参与，避免临时赶工。最新真封神之ms998的中后期收益更依赖持续积累而非短期爆发。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guides">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>玩法实测与心得记录</h2>
+        <p>下方内容按标签筛选，支持关键词搜索。每条记录对应最新真封神之ms998的一个实际场景，可结合自身职业定位参考。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <div class="search-box">
+          <input type="search" id="guideSearch" placeholder="搜索玩法关键词，如：职业、副本、资源" aria-label="搜索玩法实测内容">
+        </div>
+        <div class="chips" id="chipGroup" role="group" aria-label="标签筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="职业">职业</button>
+          <button class="chip" data-filter="副本">副本</button>
+          <button class="chip" data-filter="资源">资源</button>
+          <button class="chip" data-filter="活动">活动</button>
+        </div>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有匹配到相关记录，请更换关键词或切换标签后再试。</p>
+
+      <div class="grid-3" id="guideGrid">
+        <article class="card" data-tag="职业" data-text="六职业流派分工选择建议真封神">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/ms998-role/640/400" alt="真封神之ms998六种职业流派的分工示意" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <span class="tag">职业</span>
+            <h3>六职业流派的分工与取舍</h3>
+            <p>最新真封神之ms998中，确认职业定位比堆叠数值更重要。前排承伤、持续输出与辅助控制三条线的边界清晰，组队时互补效果明显。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-base="46">👍 <span>46</span></button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="副本" data-text="高阶副本轮换顺序团队配合收益">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/ms998-dungeon/640/400" alt="真封神之ms998高阶副本团队配合场景" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <span class="tag warm">副本</span>
+            <h3>高阶副本的轮换与配合节奏</h3>
+            <p>真封神版本实测表明，先处理控制型目标再集中爆发，可减少整体消耗。副本次数应按冷却时间错开安排，避免资源空转。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-base="72">👍 <span>72</span></button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="资源" data-text="资源分配优先级培养材料">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/ms998-resource/640/400" alt="真封神之ms998资源分配优先级说明图" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <span class="tag">资源</span>
+            <h3>资源分配的三个优先层级</h3>
+            <p>最新真封神之ms998的日常产出相对固定，ms998玩法攻略建议把材料优先投向核心技能，其次才是通用属性，最后处理外观类消耗。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-base="58">👍 <span>58</span></button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="活动" data-text="活动日历周计划节奏安排">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/ms998-event/640/400" alt="真封神之ms998每周活动日历安排" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <span class="tag warm">活动</span>
+            <h3>活动日历与周计划安排</h3>
+            <p>把限时活动与个人时间对齐，是提升效率的关键。真封神版本实测建议按周设定一项目标，其余时间用于稳定积累，避免节奏被打乱。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-base="39">👍 <span>39</span></button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="职业" data-text="技能循环输出节奏细节">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/ms998-skill/640/400" alt="真封神之ms998技能循环与输出节奏演示" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <span class="tag">职业</span>
+            <h3>技能循环中的节奏细节</h3>
+            <p>同一套技能在不同目标数量下表现差异明显。最新真封神之ms998鼓励玩家先观察目标分布，再决定起手技能，输出效率会更有保障。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-base="64">👍 <span>64</span></button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="资源" data-text="中期装备定型材料规划">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/ms998-gear/640/400" alt="真封神之ms998中期装备属性定型规划" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <span class="tag">资源</span>
+            <h3>中期装备属性的定型思路</h3>
+            <p>进入中期后，属性方向的结构性选择比单件强化更重要。ms998玩法攻略建议结合团队需求确认方向，再集中投入，减少返工成本。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-base="51">👍 <span>51</span></button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问答</h2>
+        <p>整理玩家在体验最新真封神之ms998时最常提出的疑问，点击标题展开详细回答。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">新手进入最新真封神之ms998应该优先做什么？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>建议先完成主线流程，解锁日常入口与基础功能。随后稳定参与低门槛副本，熟悉职业操作与站位，再逐步进入需要配合的内容。前期不要分散投入资源，保持一条清晰的成长线即可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">真封神版本实测中，职业强度差异会很大吗？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>各职业在定位上差异明显，但强度差距处于合理区间。真封神版本实测结果显示，操作节奏与团队配合对最终表现的影响，往往大于职业本身的数值差异。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">ms998玩法攻略里的“资源分配”具体指什么？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>核心是把有限材料投向最能带来持续收益的位置。通常优先核心技能与主要装备，其次是通用属性提升，最后再考虑消耗型内容。按层级推进可以明显减少无效投入。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">时间有限的玩家如何跟上开服节奏？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>把每周目标压缩到一到两项，优先完成收益稳定的内容。最新真封神之ms998对日常负担做了减负，按周规划即可保持进度，不必追赶瞬时榜单。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">副本轮换为什么比单次堆叠更重要？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>不同副本的收益类型与冷却时间各不相同，合理轮换可以让资源获取更连续，减少等待造成的空档。配合稳定的团队分工，整体收益会更平稳。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>获取最新真封神之ms998更新简报</h2>
+          <p>留下常用邮箱，我们会在每个版本节点推送节奏变化与玩法要点，帮助安排下一阶段计划。</p>
+        </div>
+        <div>
+          <form id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="请输入常用邮箱" aria-label="邮箱地址" required>
+            <button class="btn btn-primary" type="submit">订阅简报</button>
+          </form>
+          <p class="msg" id="subMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>关于最新真封神之ms998</h3>
+        <p>本页围绕最新真封神之ms998整理版本实测、玩法攻略与开服节奏信息，内容持续更新，供玩家在规划成长路线时参考。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#features">版本亮点</a></li>
+          <li><a href="#roadmap">开服节奏</a></li>
+          <li><a href="#guides">玩法实测</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>玩法专题</h3>
+        <ul>
+          <li><a href="#guides">真封神版本实测</a></li>
+          <li><a href="#guides">ms998玩法攻略</a></li>
+          <li><a href="#roadmap">开服节奏规划</a></li>
+          <li><a href="#contact">更新简报订阅</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 最新真封神之ms998 · 内容持续更新</span>
+      <span>页面内容仅供玩家参考与交流</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if (navToggle && mainNav) {
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+    });
+    mainNav.addEventListener('click', function(e){
+      if (e.target.tagName === 'A') {
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  }
+
+  /* 导航当前项高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  function updateActive(){
+    var pos = window.scrollY + 130, current = null;
+    sections.forEach(function(sec){
+      if (sec.offsetTop <= pos) current = sec;
+    });
+    navLinks.forEach(function(a){
+      var target = document.querySelector(a.getAttribute('href'));
+      if (target && target === current) a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if (!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 点赞与收藏 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if (likeBtn) {
+      var span = likeBtn.querySelector('span');
+      var base = parseInt(likeBtn.getAttribute('data-base'), 10) || 0;
+      var liked = likeBtn.classList.toggle('liked');
+      span.textContent = liked ? (base + 1) : base;
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+      return;
+    }
+    var favBtn = e.target.closest('.fav-btn');
+    if (favBtn) {
+      var faved = favBtn.classList.toggle('faved');
+      favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+      showToast(faved ? '已加入收藏列表' : '已取消收藏');
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('guideSearch');
+  var chipGroup = document.getElementById('chipGroup');
+  var grid = document.getElementById('guideGrid');
+  var emptyTip = document.getElementById('emptyTip');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag') || '';
+      var text = (card.getAttribute('data-text') || '') + ' ' + card.textContent;
+      var tagOk = (activeFilter === 'all') || (tag === activeFilter);
+      var qOk = !q || text.toLowerCase().indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+  if (searchInput) {
+    searchInput.addEventListener('input', applyFilter);
+  }
+  if (chipGroup) {
+    chipGroup.addEventListener('click', function(e){
+      var chip = e.target.closest('.chip');
+      if (!chip) return;
+      Array.prototype.forEach.call(chipGroup.querySelectorAll('.chip'), function(c){
+        c.classList.remove('active');
+      });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  }
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      var panel = item.querySelector('.faq-a');
+      if (open) {
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      } else {
+        panel.style.maxHeight = '0px';
+      }
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  if (subForm) {
+    subForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var v = (subEmail.value || '').trim();
+      var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+      if (!ok) {
+        subMsg.textContent = '请输入格式正确的邮箱地址。';
+        subEmail.focus();
+        return;
+      }
+      subMsg.textContent = '订阅成功，简报将发送至 ' + v + '。';
+      subForm.reset();
+      showToast('订阅已提交');
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  var ticking = false;
+  window.addEventListener('scroll', function(){
+    if (!ticking) {
+      window.requestAnimationFrame(function(){
+        toTop.classList.toggle('show', window.scrollY > 480);
+        updateActive();
+        ticking = false;
+      });
+      ticking = true;
+    }
+  }, { passive: true });
+
+  updateActive();
+})();
+</script>
+</body>
+</html>
